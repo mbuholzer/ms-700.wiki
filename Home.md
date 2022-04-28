@@ -1,3 +1,8 @@
+## Allgemeine Doku
+* Microsoft Docs https://docs.microsoft.com/de-de/microsoftteams/
+
+``
+
 
 ### Audioconferencing
 * Docs https://docs.microsoft.com/en-us/microsoftteams/audio-conferencing-in-office-365
