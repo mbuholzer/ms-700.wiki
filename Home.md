@@ -27,6 +27,7 @@
 * News for Developers https://docs.microsoft.com/en-us/microsoftteams/platform/whats-new?msclkid=68103034c60311ecb3ce847d9bf220cc
 * News for Admins https://docs.microsoft.com/en-us/microsoft-365/admin/whats-new-in-preview?msclkid=a1825b30c60311ec9735bdeb7fd7b812&view=o365-worldwide
 * News in Powershell https://docs.microsoft.com/en-us/MicrosoftTeams/teams-powershell-release-notes
+* Roadmap https://www.microsoft.com/en-us/microsoft-365/roadmap?filters=Microsoft%20Teams
 
 ## Ignite 2021
 * https://techcommunity.microsoft.com/t5/microsoft-teams-blog/microsoft-ignite-fall-2021-innovations-coming-to-microsoft-teams/ba-p/2824127?msclkid=50e5ad1dc61111ec8d93252000fadec2
