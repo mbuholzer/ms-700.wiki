@@ -11,6 +11,10 @@
 * Options Excel-List [Link](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fdownload.microsoft.com%2Fdownload%2Fd%2Fb%2F6%2Fdb6992c5-ec9a-4b02-8742-59df17dd90a7%2Fcountry-and-region-availability-(v-19OCT2021)-(en-us).xlsx&wdOrigin=BROWSELINK)
 * Pricing Switzerland (incl. Incentive) [Link](https://www.microsoft.com/de-ch/microsoft-teams/audio-conferencing?rtc=1)
 
+### Calling
+* Manage phone numbers for Calling Plan https://docs.microsoft.com/en-us/microsoftteams/manage-phone-numbers-for-your-organization/manage-phone-numbers-for-your-organization
+* Letter of Authorisation Switzerland https://www.microsoft.com/rm-CH/download/details.aspx?id=102636
+
 
 ## News
 * General https://support.microsoft.com/en-us/office/what-s-new-in-microsoft-teams-d7092a6d-c896-424c-b362-a472d5f105de?msclkid=7084f616c60411ecaa5071261b018521
