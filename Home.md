@@ -1,7 +1,13 @@
-## Allgemeine Doku
+## Gneral Info
 * Microsoft Docs https://docs.microsoft.com/de-de/microsoftteams/
+* Teams Blog https://aka.ms/Teamsblog
 
-``
+
+## Learning
+* Teams Academy https://aka.ms/TeamsAcademy
+* User Training https://support.microsoft.com/de-de/office/microsoft-teams-videoschulung-4f108e54-240b-4351-8084-b1089f0d21d7
+* User Training 2 https://support.microsoft.com/de-de/office/microsoft-teams-videoschulung-4f108e54-240b-4351-8084-b1089f0d21d7
+* Virtual Training Day (incl. Free exam) https://www.microsoft.com/en-ie/training-days?microsoft-365/enable-hybrid-work-with-microsoft-teams
 
 
 ### Audioconferencing
@@ -28,5 +34,10 @@
 ### History
 * What's New in Teams Blog Feb. 2022 https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-february-2022/ba-p/3215410?msclkid=d21b26b4c60311eca313121de70083bf
 
+
+Lession 6
+* Security, privacy and compliance in Microsoft Teams https://www.youtube.com/watch?v=yVO9WJl5scs
+* Microsoft Teams Essentials for IT | Security and Compliance https://youtu.be/91lHNKVVvQ4 
+* Identity models and authentication https://www.microsoft.com/en-us/videoplayer/embed/RE2Pjwu 
 
 
