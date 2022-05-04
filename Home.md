@@ -28,13 +28,20 @@
 * What's New in Teams Blog Feb. 2022 https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-february-2022/ba-p/3215410?msclkid=d21b26b4c60311eca313121de70083bf
 
 # Links during Sessions
+## Lesson 1
+* Security and Compliance Overview https://docs.microsoft.com/en-us/microsoftteams/security-compliance-overview
+* Governance, management and lifecycle in Microsoft Teams https://www.youtube.com/watch?v=cOCWDYc_HLs&list=PLaSOUojkSiGnKuE30ckcjnDVkMNqDv0Vl 
+* Deploy Microsoft 365 Groups at scale to power Microsoft Teams, Outlook, Yammer, and SharePoint
+https://myignite.techcommunity.microsoft.com/sessions/81555?source=sessions 
+* What are Access Reviews in Azure Active Directory?
+https://www.youtube.com/watch?v=kDRjQQ22Wkk&feature=youtu.be 
 
 
 ## Lesson 2
 * Licensing: 				https://m365maps.com/
-* Aufbewahnungsrichtlinien:	https://docs.microsoft.com/de-de/microsoftteams/retention-policies
-* Sicherheitshandbuch: 		https://docs.microsoft.com/de-de/microsoftteams/teams-security-guide
-* MSLearning Security in Teams:	https://docs.microsoft.com/de-de/learn/paths/m365-teams-security/
+* Retention Policies:	https://docs.microsoft.com/de-de/microsoftteams/retention-policies
+* Security Handbook: 		https://docs.microsoft.com/de-de/microsoftteams/teams-security-guide
+* MS Learning Security in Teams:	https://docs.microsoft.com/de-de/learn/paths/m365-teams-security/
 * Top 10 Microsoft Teams questions  https://techcommunity.microsoft.com/t5/microsoft-teams-blog/top-10-microsoft-teams-questions-from-customers-around-the-world/ba-p/377067?msclkid=3ed56099aa9411ec97b5c80aa26858c9#best
 
 ### Videos:
