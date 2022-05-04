@@ -54,6 +54,11 @@ https://www.youtube.com/watch?v=kDRjQQ22Wkk&feature=youtu.be
 * https://docs.microsoft.com/en-us/microsoftteams/microsoft-teams-online-call-flows#use-case-one-to-one
 * Microsoft Graphi API https://docs.microsoft.com/en-us/graph/overview
 
+# Lesson 4
+* Communicate with Users from other Organisations https://docs.microsoft.com/en-us/microsoftTeams/communicate-with-users-from-other-organizations
+* Manage Device Tags https://docs.microsoft.com/en-us/microsoftteams/devices/manage-device-tags
+* MS Learn Manage Chat https://docs.microsoft.com/en-us/learn/paths/manage-chat-teams-channels-apps-microsoft-teams/?WT.mc_id=M365-MVP-5000399
+
 
 ## Lesson 5
 
