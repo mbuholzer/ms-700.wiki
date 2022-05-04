@@ -37,9 +37,9 @@
 * MSLearning Security in Teams:	https://docs.microsoft.com/de-de/learn/paths/m365-teams-security/
 * Top 10 Microsoft Teams questions  https://techcommunity.microsoft.com/t5/microsoft-teams-blog/top-10-microsoft-teams-questions-from-customers-around-the-world/ba-p/377067?msclkid=3ed56099aa9411ec97b5c80aa26858c9#best
 
-* Videos:
-** Compliance: https://youtu.be/jGYRI3l69-U?t=1548
-** https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FMicrosoftDocs%2FOfficeDocsSkypeForBusiness%2Flive%2FTeams%2Fdownloads%2FSkillsEnablement_Security_Compliance.pptx&wdOrigin=BROWSELINK
+### Videos:
+* Compliance: https://youtu.be/jGYRI3l69-U?t=1548
+* https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FMicrosoftDocs%2FOfficeDocsSkypeForBusiness%2Flive%2FTeams%2Fdownloads%2FSkillsEnablement_Security_Compliance.pptx&wdOrigin=BROWSELINK
 
 ## Lesson 3
 * Prepare for Migration https://docs.microsoft.com/en-us/microsoftteams/prepare-network
