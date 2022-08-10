@@ -15,28 +15,28 @@
 * https://tomtalks.blog/ms-700-managing-microsoft-teams-exam-prep-guide-and-resources/?msclkid=c7e3229aaa9211ec87a13b596ba34636
 
 ### Knowlege Check Microsoft Lern
-* Module 1 - Get started with managing Microsoft Teams
-** https://docs.microsoft.com/en-us/learn/modules/explore-teams/10-knowledge-check
-** https://docs.microsoft.com/en-us/learn/modules/plan-deploy-microsoft-teams/8-knowledge-check
-** https://docs.microsoft.com/en-us/learn/modules/implement-lifecycle-management-governance-for-microsoft-teams/11-knowledge-check
-** https://docs.microsoft.com/en-us/learn/modules/monitor-your-microsoft-teams-environment/9-knowledge-check
+#### Module 1 - Get started with managing Microsoft Teams
+* https://docs.microsoft.com/en-us/learn/modules/explore-teams/10-knowledge-check
+* https://docs.microsoft.com/en-us/learn/modules/plan-deploy-microsoft-teams/8-knowledge-check
+* https://docs.microsoft.com/en-us/learn/modules/implement-lifecycle-management-governance-for-microsoft-teams/11-knowledge-check
+* https://docs.microsoft.com/en-us/learn/modules/monitor-your-microsoft-teams-environment/9-knowledge-check
 
-* Module 2 - Prepare the environment for a Microsoft Teams deployment
-** https://docs.microsoft.com/en-us/learn/modules/manage-access-for-external-users/10-knowledge-check
-** https://docs.microsoft.com/en-us/learn/modules/implement-security-for-microsoft-teams/08-knowledge-check
-** https://docs.microsoft.com/en-us/learn/modules/implement-compliance-for-microsoft-teams/11-knowledge-check
-** https://docs.microsoft.com/en-us/learn/modules/plan-configure-network-settings-for-microsoft-teams/10-knowledge-check
+#### Module 2 - Prepare the environment for a Microsoft Teams deployment
+* https://docs.microsoft.com/en-us/learn/modules/manage-access-for-external-users/10-knowledge-check
+* https://docs.microsoft.com/en-us/learn/modules/implement-security-for-microsoft-teams/08-knowledge-check
+* https://docs.microsoft.com/en-us/learn/modules/implement-compliance-for-microsoft-teams/11-knowledge-check
+* https://docs.microsoft.com/en-us/learn/modules/plan-configure-network-settings-for-microsoft-teams/10-knowledge-check
 
-* Module 3  - Manage chat, teams, channels, and apps in Microsoft Teams
-** https://docs.microsoft.com/en-us/learn/modules/create-manage-teams/09-knowledge-check
-** https://docs.microsoft.com/en-us/learn/modules/manage-collaboration-experiences-for-chat-channels/09-knowledge-check
-** https://docs.microsoft.com/en-us/learn/modules/manage-apps-for-microsoft-teams/
+#### Module 3  - Manage chat, teams, channels, and apps in Microsoft Teams
+* https://docs.microsoft.com/en-us/learn/modules/create-manage-teams/09-knowledge-check
+* https://docs.microsoft.com/en-us/learn/modules/manage-collaboration-experiences-for-chat-channels/09-knowledge-check
+* https://docs.microsoft.com/en-us/learn/modules/manage-apps-for-microsoft-teams/
 
-* Module 4 - 700 Manage meetings and calling in Microsoft Teams
-** https://docs.microsoft.com/en-us/learn/modules/manage-meetings-virtual-events-experiences/10-knowledge-check
-** https://docs.microsoft.com/en-us/learn/modules/manage-phone-numbers/07-knowledge-check
-** https://docs.microsoft.com/en-us/learn/modules/manage-phone-system-for-microsoft-teams/11-knowledge-check
-** https://docs.microsoft.com/en-us/learn/modules/troubleshoot-audio-video-client-issues/09-knowledge-check
+#### Module 4 - 700 Manage meetings and calling in Microsoft Teams
+* https://docs.microsoft.com/en-us/learn/modules/manage-meetings-virtual-events-experiences/10-knowledge-check
+* https://docs.microsoft.com/en-us/learn/modules/manage-phone-numbers/07-knowledge-check
+* https://docs.microsoft.com/en-us/learn/modules/manage-phone-system-for-microsoft-teams/11-knowledge-check
+* https://docs.microsoft.com/en-us/learn/modules/troubleshoot-audio-video-client-issues/09-knowledge-check
 
 
 
