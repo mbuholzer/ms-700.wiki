@@ -38,8 +38,6 @@
 * https://docs.microsoft.com/en-us/learn/modules/manage-phone-system-for-microsoft-teams/11-knowledge-check
 * https://docs.microsoft.com/en-us/learn/modules/troubleshoot-audio-video-client-issues/09-knowledge-check
 
-
-
 ## News
 * General https://support.microsoft.com/en-us/office/what-s-new-in-microsoft-teams-d7092a6d-c896-424c-b362-a472d5f105de?msclkid=7084f616c60411ecaa5071261b018521
 * News for Developers https://docs.microsoft.com/en-us/microsoftteams/platform/whats-new?msclkid=68103034c60311ecb3ce847d9bf220cc
@@ -53,8 +51,8 @@
 ### History
 * What's New in Teams Blog Feb. 2022 https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-february-2022/ba-p/3215410?msclkid=d21b26b4c60311eca313121de70083bf
 
-# Links during Sessions
-## Lesson 1
+# Links during Course (Update in progress 10.8.2022)
+## Module 1
 * Security and Compliance Overview https://docs.microsoft.com/en-us/microsoftteams/security-compliance-overview
 * Governance, management and lifecycle in Microsoft Teams https://www.youtube.com/watch?v=cOCWDYc_HLs&list=PLaSOUojkSiGnKuE30ckcjnDVkMNqDv0Vl 
 * Deploy Microsoft 365 Groups at scale to power Microsoft Teams, Outlook, Yammer, and SharePoint
@@ -63,18 +61,18 @@ https://myignite.techcommunity.microsoft.com/sessions/81555?source=sessions
 https://www.youtube.com/watch?v=kDRjQQ22Wkk&feature=youtu.be 
 
 
-## Lesson 2
+## Module 2
 * Licensing: 				https://m365maps.com/
 * Retention Policies:	https://docs.microsoft.com/de-de/microsoftteams/retention-policies
 * Security Handbook: 		https://docs.microsoft.com/de-de/microsoftteams/teams-security-guide
 * MS Learning Security in Teams:	https://docs.microsoft.com/de-de/learn/paths/m365-teams-security/
 * Top 10 Microsoft Teams questions  https://techcommunity.microsoft.com/t5/microsoft-teams-blog/top-10-microsoft-teams-questions-from-customers-around-the-world/ba-p/377067?msclkid=3ed56099aa9411ec97b5c80aa26858c9#best
 
-### Videos:
+### Videos (additional)
 * Compliance: https://youtu.be/jGYRI3l69-U?t=1548
 * https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FMicrosoftDocs%2FOfficeDocsSkypeForBusiness%2Flive%2FTeams%2Fdownloads%2FSkillsEnablement_Security_Compliance.pptx&wdOrigin=BROWSELINK
 
-## Lesson 3
+## Module 3
 * Prepare for Migration https://docs.microsoft.com/en-us/microsoftteams/prepare-network
 * Media Flow in Teams https://stefanoceruti.wordpress.com/2017/08/23/media-flow-in-microsoft-teams/
 * https://docs.microsoft.com/en-us/microsoftteams/microsoft-teams-online-call-flows#use-case-one-to-one
@@ -86,16 +84,13 @@ https://www.youtube.com/watch?v=kDRjQQ22Wkk&feature=youtu.be
 * MS Learn Manage Chat https://docs.microsoft.com/en-us/learn/paths/manage-chat-teams-channels-apps-microsoft-teams/?WT.mc_id=M365-MVP-5000399
 
 
-## Lesson 5
-
+## Module 4
 ### Audioconferencing
 * Docs https://docs.microsoft.com/en-us/microsoftteams/audio-conferencing-in-office-365
 * Options Switzerland https://docs.microsoft.com/de-de/MicrosoftTeams/country-and-region-availability-for-audio-conferencing-and-calling-plans/availability-in-switzerland
 * Options https://docs.microsoft.com/de-de/MicrosoftTeams/country-and-region-availability-for-audio-conferencing-and-calling-plans
 * Options Excel-List [Link](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fdownload.microsoft.com%2Fdownload%2Fd%2Fb%2F6%2Fdb6992c5-ec9a-4b02-8742-59df17dd90a7%2Fcountry-and-region-availability-(v-19OCT2021)-(en-us).xlsx&wdOrigin=BROWSELINK)
 * Pricing Switzerland (incl. incentive) [Link](https://www.microsoft.com/de-ch/microsoft-teams/audio-conferencing?rtc=1)
-
-## Lesson 6
 
 ### MS Calling
 * Manage phone numbers for Calling Plan https://docs.microsoft.com/en-us/microsoftteams/manage-phone-numbers-for-your-organization/manage-phone-numbers-for-your-organization
