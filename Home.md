@@ -8,13 +8,17 @@
 * Teams Academy https://aka.ms/TeamsAcademy
 * User Training https://support.microsoft.com/de-de/office/microsoft-teams-videoschulung-4f108e54-240b-4351-8084-b1089f0d21d7
 * User Training 2 https://support.microsoft.com/de-de/office/microsoft-teams-videoschulung-4f108e54-240b-4351-8084-b1089f0d21d7
-* Virtual Training Day (incl. Free exam) https://www.microsoft.com/en-ie/training-days?microsoft-365/enable-hybrid-work-with-microsoft-teams
+* Virtual Training Day (incl. free exam) https://www.microsoft.com/en-ie/training-days?microsoft-365/enable-hybrid-work-with-microsoft-teams
 
-## Examprep
+## Exam prep
 * https://vladtalkstech.com/ms-700-study-guide-managing-microsoft-teams?msclkid=c7e28b0baa9211ec8fcdfde30ef48b1f
 * https://tomtalks.blog/ms-700-managing-microsoft-teams-exam-prep-guide-and-resources/?msclkid=c7e3229aaa9211ec87a13b596ba34636
 
-### Knowlege Check Microsoft Lern
+### Knowledge Check Microsoft Learn
+
+'
+TIPP: Login with your Microsoft Learn Account (private) or create your Microsoft Learn first
+
 #### Module 1 - Get started with managing Microsoft Teams
 * https://docs.microsoft.com/en-us/learn/modules/explore-teams/10-knowledge-check
 * https://docs.microsoft.com/en-us/learn/modules/plan-deploy-microsoft-teams/8-knowledge-check
