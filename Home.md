@@ -28,11 +28,16 @@
 ** https://docs.microsoft.com/en-us/learn/modules/plan-configure-network-settings-for-microsoft-teams/10-knowledge-check
 
 * Module 3  - Manage chat, teams, channels, and apps in Microsoft Teams
-https://docs.microsoft.com/en-us/learn/modules/create-manage-teams/09-knowledge-check
-https://docs.microsoft.com/en-us/learn/modules/manage-collaboration-experiences-for-chat-channels/09-knowledge-check
-https://docs.microsoft.com/en-us/learn/modules/manage-apps-for-microsoft-teams/
+** https://docs.microsoft.com/en-us/learn/modules/create-manage-teams/09-knowledge-check
+** https://docs.microsoft.com/en-us/learn/modules/manage-collaboration-experiences-for-chat-channels/09-knowledge-check
+** https://docs.microsoft.com/en-us/learn/modules/manage-apps-for-microsoft-teams/
 
-* Module 4 -
+* Module 4 - 700 Manage meetings and calling in Microsoft Teams
+** https://docs.microsoft.com/en-us/learn/modules/manage-meetings-virtual-events-experiences/10-knowledge-check
+** https://docs.microsoft.com/en-us/learn/modules/manage-phone-numbers/07-knowledge-check
+** https://docs.microsoft.com/en-us/learn/modules/manage-phone-system-for-microsoft-teams/11-knowledge-check
+** https://docs.microsoft.com/en-us/learn/modules/troubleshoot-audio-video-client-issues/09-knowledge-check
+
 
 
 ## News
@@ -98,3 +103,8 @@ https://www.youtube.com/watch?v=kDRjQQ22Wkk&feature=youtu.be
 * Security, privacy, and compliance in Microsoft Teams https://www.youtube.com/watch?v=yVO9WJl5scs
 * Microsoft Teams Essentials for IT | Security and Compliance https://youtu.be/91lHNKVVvQ4 
 * Identity models and authentication https://www.microsoft.com/en-us/videoplayer/embed/RE2Pjwu 
+
+---
+# Annex
+* Migration from Skype Business https://docs.microsoft.com/en-us/microsoftteams/upgrade-start-here
+
